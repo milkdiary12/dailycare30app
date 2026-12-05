@@ -1,0 +1,6 @@
+{
+  "name": "DailyCare 30",
+  "description": "Personal mobile-first Android PWA for daily routine, vegetarian nutrition, water intake, health check-ins, study timer, and 7-day/30-day progress reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
